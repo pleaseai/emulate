@@ -77,7 +77,7 @@
     }
   },
   "dependencies": {
-    "@emulators/core": "^0.14.0",
+    "@emulators/core": "^0.15.0",
     "@pleaseai/emulate-asana": "workspace:*",
     "@pleaseai/emulate-autumn": "workspace:*",
     "@pleaseai/emulate-firebase": "workspace:*",
