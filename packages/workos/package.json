@@ -31,8 +31,8 @@
     "type-check": "bun check"
   },
   "dependencies": {
-    "@emulators/core": "^0.14.0",
-    "jose": "^6.2.17"
+    "@emulators/core": "^0.15.0",
+    "jose": "^6.3.0"
   },
   "devDependencies": {
     "@workos-inc/node": "^12.2.0",
