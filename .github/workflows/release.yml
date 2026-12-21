@@ -29,14 +29,14 @@ jobs:
       # release PR like any other PR.
       - name: Create app token
         id: app-token
-        uses: actions/create-github-app-token@v3.2.0
+        uses: actions/create-github-app-token@v3.4.0
         with:
           client-id: ${{ vars.RELEASE_GITHUB_APP_CLIENT_ID }}
           private-key: ${{ secrets.RELEASE_GITHUB_APP_PRIVATE_KEY }}
           permission-contents: write
           permission-pull-requests: write
 
-      - uses: googleapis/release-please-action@v5.0.0
+      - uses: googleapis/release-please-action@v5.0.2
         id: release
         with:
           token: ${{ steps.app-token.outputs.token }}
@@ -67,7 +67,7 @@ jobs:
       # (bun + node, which provides the npm CLI used to publish). No tool
       # cache: this job publishes to npm, so a poisoned cache entry could end
       # up in the published packages.
-      - uses: jdx/mise-action@v5.2.6
+      - uses: jdx/mise-action@v5.6.1
         with:
           cache: false
 
