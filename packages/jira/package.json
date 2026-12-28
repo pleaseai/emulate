@@ -34,8 +34,8 @@
     "@emulators/core": "^0.14.0"
   },
   "devDependencies": {
-    "jira.js": "^6.2.0",
+    "jira.js": "^6.5.0",
     "tsup": "^9",
-    "typescript": "^6"
+    "typescript": "^7"
   }
 }
